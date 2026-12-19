@@ -1,0 +1,9 @@
+{
+  "id": "ondaero",
+  "name": "Ondaero",
+  "version": "0.1.0",
+  "minAppVersion": "1.11.4",
+  "description": "Preview and sync task checkboxes in selected folders with Ondaero lists.",
+  "author": "Ondaero",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,21 @@
+.ondaero-panel .setting-item {
+  flex-wrap: wrap;
+  gap: var(--size-4-2);
+}
+.ondaero-panel .setting-item-info {
+  flex: 1 1 15rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ondaero-panel .setting-item-control {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.ondaero-panel .setting-item-control > * {
+  max-width: 100%;
+}
+.ondaero-panel .ondaero-diff {
+  white-space: pre-wrap;
+  color: var(--text-normal);
+  margin-block: var(--size-4-2);
+}
